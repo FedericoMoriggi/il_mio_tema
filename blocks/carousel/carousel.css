@@ -1,0 +1,41 @@
+img.slick-slide {
+    height: auto;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+div.slick-track{
+    align-items: center;
+    height: auto;
+    width: auto;
+}
+
+.wp-block-post-content{
+    display: flex;
+    align-items: center;
+}
+
+
+button.slick-arrow.slick-next{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+div.carousel.slick-initialized.slick-slider{
+    margin-bottom: 200px;
+    margin-top: -200px;
+}
+
+button{
+    color: black;
+    background-color: #f1c925;
+    margin-top: 2em;
+    border-radius: 50px;
+    width: 120px;
+    height: 60px;
+    font-size: 32px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration: underline;
+}
